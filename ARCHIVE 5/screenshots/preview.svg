@@ -1,0 +1,23 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="720" fill="#0B1120"/>
+<rect x="50" y="40" width="1100" height="640" rx="32" fill="#111827" stroke="#263244"/>
+<text x="90" y="95" fill="#E5E7EB" font-family="Arial" font-size="34" font-weight="800">LearnSphere V5</text>
+<rect x="950" y="62" width="110" height="38" rx="19" fill="#1F2937"/>
+<text x="980" y="87" fill="#FACC15" font-family="Arial" font-size="18">Dark</text>
+<text x="90" y="165" fill="#FFFFFF" font-family="Arial" font-size="46" font-weight="800">Search knowledge legally from one place.</text>
+<text x="90" y="210" fill="#9CA3AF" font-family="Arial" font-size="20">Books • Libraries • Wikipedia • Open Library • WorldCat • Public Domain</text>
+<rect x="90" y="250" width="760" height="60" rx="16" fill="#F9FAFB"/>
+<text x="120" y="287" fill="#667085" font-family="Arial" font-size="18">Search: Hibbeler, Plato, Quantum, Jane Austen...</text>
+<rect x="870" y="250" width="150" height="60" rx="16" fill="#FACC15"/>
+<text x="916" y="287" fill="#111827" font-family="Arial" font-size="18" font-weight="800">Search</text>
+<rect x="90" y="360" width="470" height="230" rx="22" fill="#0F172A" stroke="#263244"/>
+<text x="120" y="405" fill="#E5E7EB" font-family="Arial" font-size="28" font-weight="800">AI Answer Panel</text>
+<text x="120" y="450" fill="#9CA3AF" font-family="Arial" font-size="18">Source-aware legal access guide and next steps.</text>
+<rect x="610" y="360" width="470" height="230" rx="22" fill="#0F172A" stroke="#263244"/>
+<text x="640" y="405" fill="#E5E7EB" font-family="Arial" font-size="28" font-weight="800">Knowledge Graph</text>
+<circle cx="700" cy="490" r="34" fill="#E5E7EB"/>
+<circle cx="820" cy="455" r="28" fill="#1D4ED8"/>
+<circle cx="930" cy="510" r="28" fill="#FACC15"/>
+<path d="M733 482 L793 463" stroke="#9CA3AF" stroke-width="3"/>
+<path d="M733 498 L902 508" stroke="#9CA3AF" stroke-width="3"/>
+</svg>

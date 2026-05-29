@@ -1,0 +1,28 @@
+{
+  "name": "learnsphere-v5",
+  "version": "5.0.0",
+  "description": "Dynamic knowledge discovery platform with live APIs, autocomplete, dark mode, analytics, and legal source guidance.",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js"
+  },
+  "keywords": [
+    "knowledge-graph",
+    "book-search",
+    "open-library",
+    "worldcat",
+    "wikipedia",
+    "education"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
